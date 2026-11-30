@@ -8,7 +8,7 @@
             "admob_inters": "ca-app-pub-6183692340317142/7998650656",
             "facebook_banner": "768680357257512_768680907257457",
             "facebook_inters": "768680357257512_1466735830785291",
-            "interval_inters": 8,
+            "interval_inters": 10,
             "//first_comment":  "jumlah iklan interstisial jika ditulis 10 maka yang tampil dibagi 2 - jadi yang tampil 5 "
         }
     ]
